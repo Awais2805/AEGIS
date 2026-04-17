@@ -41,4 +41,4 @@ sudo python3 assistant.py
 
 ## Stack
 
-- Python, python-nmap, Groq API, Rich
+- Python, python-nmap, Groq API, 
