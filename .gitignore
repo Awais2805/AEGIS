@@ -1,0 +1,7 @@
+.env
+*.md.bak
+__pycache__/
+*.pyc
+AEGIS_Logs/
+logs/
+.DS_Store

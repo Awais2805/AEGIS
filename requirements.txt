@@ -1,0 +1,4 @@
+python-nmap
+groq
+python-dotenv
+rich
